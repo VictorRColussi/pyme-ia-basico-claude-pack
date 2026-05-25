@@ -1,0 +1,10 @@
+{
+  "name": "pyme-ia-basico",
+  "description": "Pack gratuito de skills y agentes para que pymes usen IA en administración, atención al cliente y contenido simple.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Victor R. Colussi",
+    "url": "https://victorcolussi.com"
+  },
+  "license": "MIT"
+}

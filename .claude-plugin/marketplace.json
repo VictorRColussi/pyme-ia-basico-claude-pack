@@ -1,0 +1,15 @@
+{
+  "name": "pyme-ia-basico-marketplace",
+  "owner": {
+    "name": "Victor R. Colussi",
+    "url": "https://victorcolussi.com"
+  },
+  "description": "Marketplace gratuito de skills y agentes básicos para pymes en español latino.",
+  "plugins": [
+    {
+      "name": "pyme-ia-basico",
+      "source": ".",
+      "description": "Pack básico de IA para pymes: administración, atención al cliente y contenido simple."
+    }
+  ]
+}
